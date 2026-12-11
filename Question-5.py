@@ -1,24 +1,12 @@
-class sec:
-    
-    def setvalues(self, a, b):
-     
-        while True:
-            c = int(input())
-            if c == 0:
-                print("Exiting!")
-                break
-            
-            elif c == 1:
-                print(f"Result:  {a%b}")
-                
-            elif c == 2:
-                print(f"Result: {a/b : g}")
-        
-            else:
-                print("invalid choice")
-        
-        
-obj = sec()
-a = int(input())
-b = int(input())
-obj.setvalues(a, b)
+def count_lines_not_starting_with_t():
+  count = 0
+  # Open the file story.txt in read mode
+  with open("story.txt", "r") as file:
+    for line in file:
+      # Check if the first character of the line is not 'T'
+      if not line.startswith("T"):
+        count += 1
+  print("Number of lines not starting with 'T':", count)
+
+
+count_lines_not_starting_with_t()

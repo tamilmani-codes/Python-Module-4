@@ -1,7 +1,12 @@
-num = int(input())
+def merge(d1, d2):
+  merged_dict = {**d1, **d2}
+  return merged_dict
 
-fact = 1
-for i in range(1, num+1):
-    fact = fact * i
-    
-print(f"Factorial of the given number {num} is {fact}")
+
+# Define two dictionaries with some key-value pairs
+dict1 = {"a": 1, "b": 2, "c": 3}
+dict2 = {"c": 30, "d": 4, "e": 5}
+
+# Call the merge() function and print the merged dictionary
+result = merge(dict1, dict2)
+print("Merged Dictionary:", result)
